@@ -1,0 +1,724 @@
+{
+  "generated_for": "Torodo DevOps Task 2 (synthetic data)",
+  "series": [
+    {
+      "id": "S001",
+      "title": "Monsoon Detectives",
+      "language": "hi",
+      "episodes": 25,
+      "avg_minutes": 10,
+      "tags": [
+        "comedy"
+      ],
+      "added_on": "2026-03-22"
+    },
+    {
+      "id": "S002",
+      "title": "Tea Estate Folk Songs",
+      "language": "or",
+      "episodes": 7,
+      "avg_minutes": 40,
+      "tags": [
+        "mystery"
+      ],
+      "added_on": "2026-02-20"
+    },
+    {
+      "id": "S003",
+      "title": "Old City Science Hour",
+      "language": "bn",
+      "episodes": 40,
+      "avg_minutes": 8,
+      "tags": [
+        "food",
+        "history",
+        "mystery"
+      ],
+      "added_on": "2026-03-04"
+    },
+    {
+      "id": "S004",
+      "title": "Midnight Tales",
+      "language": "ta",
+      "episodes": 47,
+      "avg_minutes": 40,
+      "tags": [
+        "comedy",
+        "kids",
+        "learning"
+      ],
+      "added_on": "2026-10-21"
+    },
+    {
+      "id": "S005",
+      "title": "Monsoon Ghost Stories",
+      "language": "te",
+      "episodes": 32,
+      "avg_minutes": 15,
+      "tags": [
+        "learning"
+      ],
+      "added_on": "2026-05-02"
+    },
+    {
+      "id": "S006",
+      "title": "Fisherfolk Detectives",
+      "language": "mr",
+      "episodes": 59,
+      "avg_minutes": 25,
+      "tags": [
+        "learning"
+      ],
+      "added_on": "2026-10-11"
+    },
+    {
+      "id": "S007",
+      "title": "Old City Letters",
+      "language": "kn",
+      "episodes": 15,
+      "avg_minutes": 15,
+      "tags": [
+        "bedtime",
+        "family",
+        "food"
+      ],
+      "added_on": "2026-02-18"
+    },
+    {
+      "id": "S008",
+      "title": "Market Science Hour",
+      "language": "ml",
+      "episodes": 13,
+      "avg_minutes": 22,
+      "tags": [
+        "drama",
+        "learning"
+      ],
+      "added_on": "2026-01-21"
+    },
+    {
+      "id": "S009",
+      "title": "Harbour Science Hour",
+      "language": "en",
+      "episodes": 48,
+      "avg_minutes": 40,
+      "tags": [
+        "history",
+        "science"
+      ],
+      "added_on": "2026-11-03"
+    },
+    {
+      "id": "S010",
+      "title": "Village Ghost Stories",
+      "language": "hi",
+      "episodes": 27,
+      "avg_minutes": 18,
+      "tags": [
+        "folk",
+        "food",
+        "learning"
+      ],
+      "added_on": "2026-04-10"
+    },
+    {
+      "id": "S011",
+      "title": "Mango Grove Science Hour",
+      "language": "or",
+      "episodes": 41,
+      "avg_minutes": 15,
+      "tags": [
+        "drama",
+        "mystery",
+        "science"
+      ],
+      "added_on": "2026-05-09"
+    },
+    {
+      "id": "S012",
+      "title": "Old City Detectives",
+      "language": "bn",
+      "episodes": 29,
+      "avg_minutes": 25,
+      "tags": [
+        "history",
+        "mystery",
+        "travel"
+      ],
+      "added_on": "2026-08-14"
+    },
+    {
+      "id": "S013",
+      "title": "Harbour Tales",
+      "language": "ta",
+      "episodes": 22,
+      "avg_minutes": 18,
+      "tags": [
+        "food",
+        "history",
+        "learning"
+      ],
+      "added_on": "2026-05-26"
+    },
+    {
+      "id": "S014",
+      "title": "Courtyard Legends",
+      "language": "te",
+      "episodes": 32,
+      "avg_minutes": 18,
+      "tags": [
+        "family",
+        "folk",
+        "science"
+      ],
+      "added_on": "2026-10-13"
+    },
+    {
+      "id": "S015",
+      "title": "Hilltop Mysteries",
+      "language": "mr",
+      "episodes": 25,
+      "avg_minutes": 22,
+      "tags": [
+        "food",
+        "history"
+      ],
+      "added_on": "2026-09-06"
+    },
+    {
+      "id": "S016",
+      "title": "Harbour Diaries",
+      "language": "kn",
+      "episodes": 48,
+      "avg_minutes": 40,
+      "tags": [
+        "learning"
+      ],
+      "added_on": "2026-03-22"
+    },
+    {
+      "id": "S017",
+      "title": "Mango Grove History Walks",
+      "language": "ml",
+      "episodes": 19,
+      "avg_minutes": 15,
+      "tags": [
+        "bedtime",
+        "comedy",
+        "family"
+      ],
+      "added_on": "2026-08-08"
+    },
+    {
+      "id": "S018",
+      "title": "Fisherfolk Diaries",
+      "language": "en",
+      "episodes": 53,
+      "avg_minutes": 15,
+      "tags": [
+        "food"
+      ],
+      "added_on": "2026-08-11"
+    },
+    {
+      "id": "S019",
+      "title": "Market Folk Songs",
+      "language": "en",
+      "episodes": 59,
+      "avg_minutes": 40,
+      "tags": [
+        "comedy",
+        "travel"
+      ],
+      "added_on": "2026-09-02"
+    },
+    {
+      "id": "S020",
+      "title": "Salt Pan Bedtime Stories",
+      "language": "ml",
+      "episodes": 46,
+      "avg_minutes": 8,
+      "tags": [
+        "drama",
+        "mystery"
+      ],
+      "added_on": "2026-02-01"
+    },
+    {
+      "id": "S021",
+      "title": "Courtyard Folk Songs",
+      "language": "or",
+      "episodes": 57,
+      "avg_minutes": 12,
+      "tags": [
+        "family",
+        "learning"
+      ],
+      "added_on": "2026-06-17"
+    },
+    {
+      "id": "S022",
+      "title": "Railway Letters",
+      "language": "or",
+      "episodes": 41,
+      "avg_minutes": 40,
+      "tags": [
+        "family",
+        "science"
+      ],
+      "added_on": "2026-11-16"
+    },
+    {
+      "id": "S023",
+      "title": "Hilltop Tales",
+      "language": "bn",
+      "episodes": 40,
+      "avg_minutes": 25,
+      "tags": [
+        "drama",
+        "food",
+        "history"
+      ],
+      "added_on": "2026-09-08"
+    },
+    {
+      "id": "S024",
+      "title": "Village Mysteries",
+      "language": "ta",
+      "episodes": 12,
+      "avg_minutes": 22,
+      "tags": [
+        "folk",
+        "mystery"
+      ],
+      "added_on": "2026-10-01"
+    },
+    {
+      "id": "S025",
+      "title": "Railway Mysteries",
+      "language": "or",
+      "episodes": 58,
+      "avg_minutes": 12,
+      "tags": [
+        "history"
+      ],
+      "added_on": "2026-05-06"
+    },
+    {
+      "id": "S026",
+      "title": "Hilltop Ghost Stories",
+      "language": "hi",
+      "episodes": 15,
+      "avg_minutes": 30,
+      "tags": [
+        "comedy",
+        "mystery"
+      ],
+      "added_on": "2026-02-23"
+    },
+    {
+      "id": "S027",
+      "title": "Salt Pan Conversations",
+      "language": "mr",
+      "episodes": 34,
+      "avg_minutes": 15,
+      "tags": [
+        "kids"
+      ],
+      "added_on": "2026-02-10"
+    },
+    {
+      "id": "S028",
+      "title": "Harbour Bedtime Stories",
+      "language": "en",
+      "episodes": 27,
+      "avg_minutes": 18,
+      "tags": [
+        "food"
+      ],
+      "added_on": "2026-08-26"
+    },
+    {
+      "id": "S029",
+      "title": "Temple Town Science Hour",
+      "language": "te",
+      "episodes": 9,
+      "avg_minutes": 18,
+      "tags": [
+        "bedtime",
+        "travel"
+      ],
+      "added_on": "2026-10-05"
+    },
+    {
+      "id": "S030",
+      "title": "Railway Bedtime Stories",
+      "language": "ta",
+      "episodes": 10,
+      "avg_minutes": 22,
+      "tags": [
+        "comedy",
+        "food",
+        "mystery"
+      ],
+      "added_on": "2026-02-07"
+    },
+    {
+      "id": "S031",
+      "title": "Mango Grove Bedtime Stories",
+      "language": "or",
+      "episodes": 47,
+      "avg_minutes": 30,
+      "tags": [
+        "family",
+        "folk",
+        "science"
+      ],
+      "added_on": "2026-11-09"
+    },
+    {
+      "id": "S032",
+      "title": "Market Diaries",
+      "language": "hi",
+      "episodes": 48,
+      "avg_minutes": 10,
+      "tags": [
+        "science"
+      ],
+      "added_on": "2026-11-12"
+    },
+    {
+      "id": "S033",
+      "title": "Fisherfolk Mysteries",
+      "language": "en",
+      "episodes": 4,
+      "avg_minutes": 25,
+      "tags": [
+        "drama",
+        "learning",
+        "travel"
+      ],
+      "added_on": "2026-05-08"
+    },
+    {
+      "id": "S034",
+      "title": "Salt Pan Letters",
+      "language": "ml",
+      "episodes": 19,
+      "avg_minutes": 22,
+      "tags": [
+        "learning"
+      ],
+      "added_on": "2026-10-20"
+    },
+    {
+      "id": "S035",
+      "title": "Monsoon Kitchen Stories",
+      "language": "hi",
+      "episodes": 40,
+      "avg_minutes": 8,
+      "tags": [
+        "comedy",
+        "drama",
+        "folk"
+      ],
+      "added_on": "2026-01-10"
+    },
+    {
+      "id": "S036",
+      "title": "Tamarind Diaries",
+      "language": "te",
+      "episodes": 5,
+      "avg_minutes": 15,
+      "tags": [
+        "bedtime",
+        "travel"
+      ],
+      "added_on": "2026-05-01"
+    },
+    {
+      "id": "S037",
+      "title": "Monsoon Letters",
+      "language": "ml",
+      "episodes": 26,
+      "avg_minutes": 30,
+      "tags": [
+        "mystery"
+      ],
+      "added_on": "2026-02-19"
+    },
+    {
+      "id": "S038",
+      "title": "Midnight Diaries",
+      "language": "ta",
+      "episodes": 33,
+      "avg_minutes": 8,
+      "tags": [
+        "history",
+        "travel"
+      ],
+      "added_on": "2026-04-11"
+    },
+    {
+      "id": "S039",
+      "title": "Midnight Mysteries",
+      "language": "ml",
+      "episodes": 55,
+      "avg_minutes": 25,
+      "tags": [
+        "travel"
+      ],
+      "added_on": "2026-09-13"
+    },
+    {
+      "id": "S040",
+      "title": "Tamarind Ghost Stories",
+      "language": "ml",
+      "episodes": 20,
+      "avg_minutes": 30,
+      "tags": [
+        "drama"
+      ],
+      "added_on": "2026-01-04"
+    },
+    {
+      "id": "S041",
+      "title": "Tamarind Letters",
+      "language": "ta",
+      "episodes": 57,
+      "avg_minutes": 40,
+      "tags": [
+        "history"
+      ],
+      "added_on": "2026-01-20"
+    },
+    {
+      "id": "S042",
+      "title": "Hilltop Kitchen Stories",
+      "language": "en",
+      "episodes": 33,
+      "avg_minutes": 25,
+      "tags": [
+        "kids"
+      ],
+      "added_on": "2026-08-23"
+    },
+    {
+      "id": "S043",
+      "title": "Hilltop Science Hour",
+      "language": "ta",
+      "episodes": 51,
+      "avg_minutes": 22,
+      "tags": [
+        "family",
+        "mystery"
+      ],
+      "added_on": "2026-05-10"
+    },
+    {
+      "id": "S044",
+      "title": "Midnight Detectives",
+      "language": "te",
+      "episodes": 35,
+      "avg_minutes": 15,
+      "tags": [
+        "family"
+      ],
+      "added_on": "2026-04-22"
+    },
+    {
+      "id": "S045",
+      "title": "Harbour Mysteries",
+      "language": "hi",
+      "episodes": 46,
+      "avg_minutes": 15,
+      "tags": [
+        "learning",
+        "mystery"
+      ],
+      "added_on": "2026-06-24"
+    },
+    {
+      "id": "S046",
+      "title": "Fisherfolk Legends",
+      "language": "ml",
+      "episodes": 13,
+      "avg_minutes": 40,
+      "tags": [
+        "family",
+        "travel"
+      ],
+      "added_on": "2026-09-08"
+    },
+    {
+      "id": "S047",
+      "title": "Market Tales",
+      "language": "te",
+      "episodes": 33,
+      "avg_minutes": 22,
+      "tags": [
+        "history",
+        "kids"
+      ],
+      "added_on": "2026-04-12"
+    },
+    {
+      "id": "S048",
+      "title": "Fisherfolk History Walks",
+      "language": "bn",
+      "episodes": 15,
+      "avg_minutes": 25,
+      "tags": [
+        "kids",
+        "learning"
+      ],
+      "added_on": "2026-05-04"
+    },
+    {
+      "id": "S049",
+      "title": "Mango Grove Ghost Stories",
+      "language": "bn",
+      "episodes": 43,
+      "avg_minutes": 10,
+      "tags": [
+        "drama"
+      ],
+      "added_on": "2026-02-15"
+    },
+    {
+      "id": "S050",
+      "title": "Monsoon Legends",
+      "language": "mr",
+      "episodes": 11,
+      "avg_minutes": 25,
+      "tags": [
+        "folk",
+        "history",
+        "science"
+      ],
+      "added_on": "2026-09-05"
+    },
+    {
+      "id": "S051",
+      "title": "Monsoon Diaries",
+      "language": "hi",
+      "episodes": 50,
+      "avg_minutes": 40,
+      "tags": [
+        "kids",
+        "learning"
+      ],
+      "added_on": "2026-02-13"
+    },
+    {
+      "id": "S052",
+      "title": "Market Legends",
+      "language": "bn",
+      "episodes": 33,
+      "avg_minutes": 12,
+      "tags": [
+        "history",
+        "mystery",
+        "travel"
+      ],
+      "added_on": "2026-02-06"
+    },
+    {
+      "id": "S053",
+      "title": "Hilltop Bedtime Stories",
+      "language": "en",
+      "episodes": 25,
+      "avg_minutes": 10,
+      "tags": [
+        "drama",
+        "family",
+        "travel"
+      ],
+      "added_on": "2026-07-24"
+    },
+    {
+      "id": "S054",
+      "title": "Courtyard Tales",
+      "language": "mr",
+      "episodes": 41,
+      "avg_minutes": 15,
+      "tags": [
+        "learning",
+        "travel"
+      ],
+      "added_on": "2026-07-04"
+    },
+    {
+      "id": "S055",
+      "title": "Railway Science Hour",
+      "language": "bn",
+      "episodes": 37,
+      "avg_minutes": 15,
+      "tags": [
+        "drama",
+        "folk",
+        "history"
+      ],
+      "added_on": "2026-02-28"
+    },
+    {
+      "id": "S056",
+      "title": "Tamarind Detectives",
+      "language": "bn",
+      "episodes": 27,
+      "avg_minutes": 10,
+      "tags": [
+        "comedy"
+      ],
+      "added_on": "2026-06-28"
+    },
+    {
+      "id": "S057",
+      "title": "Railway Conversations",
+      "language": "mr",
+      "episodes": 53,
+      "avg_minutes": 15,
+      "tags": [
+        "food"
+      ],
+      "added_on": "2026-01-07"
+    },
+    {
+      "id": "S058",
+      "title": "Midnight Bedtime Stories",
+      "language": "te",
+      "episodes": 33,
+      "avg_minutes": 22,
+      "tags": [
+        "travel"
+      ],
+      "added_on": "2026-06-09"
+    },
+    {
+      "id": "S059",
+      "title": "Old City Diaries",
+      "language": "ta",
+      "episodes": 4,
+      "avg_minutes": 15,
+      "tags": [
+        "bedtime",
+        "food",
+        "mystery"
+      ],
+      "added_on": "2026-02-22"
+    },
+    {
+      "id": "S060",
+      "title": "Railway Tales",
+      "language": "bn",
+      "episodes": 56,
+      "avg_minutes": 18,
+      "tags": [
+        "drama",
+        "family",
+        "kids"
+      ],
+      "added_on": "2026-05-21"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Builds the release artefact on Linux and on Windows and checks that both
+# builds produce exactly the same bytes.
+name: reproducible-build
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Build
+        run: python build.py
+      - name: Record artefact hash
+        shell: bash
+        run: python tools/hash_dist.py | tee "hash-${RUNNER_OS}.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hash-${{ runner.os }}
+          path: hash-${{ runner.os }}.txt
+
+  compare:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hash-*
+          merge-multiple: true
+      - name: Linux and Windows builds must be identical
+        run: |
+          echo "Linux:   $(cat hash-Linux.txt)"
+          echo "Windows: $(cat hash-Windows.txt)"
+          if [ "$(cut -d' ' -f1 hash-Linux.txt)" = "$(cut -d' ' -f1 hash-Windows.txt)" ]; then
+            echo "IDENTICAL"
+          else
+            echo "DIFFERENT - the build is not reproducible across operating systems"
+            exit 1
+          fi

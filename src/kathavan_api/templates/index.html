@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <link rel="stylesheet" href="/static/player.css">
+</head>
+<body>
+  <header class="top">
+    <img src="/static/icons/logo.png" alt="" width="48" height="48">
+    <h1>$title</h1>
+    <p class="tagline">$tagline</p>
+  </header>
+  <main>
+    <ul class="cards">
+$cards
+    </ul>
+    <div class="player" id="player" hidden>
+      <button type="button" id="play"><img src="/static/icons/play.png" alt="Play" width="24" height="24"></button>
+      <button type="button" id="pause"><img src="/static/icons/pause.png" alt="Pause" width="24" height="24"></button>
+    </div>
+  </main>
+  <footer>kathavan-api $version</footer>
+  <script src="/static/player.js"></script>
+</body>
+</html>

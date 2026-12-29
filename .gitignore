@@ -1,0 +1,16 @@
+# build output
+dist/
+build/
+.repro-tmp/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# developer-only settings: never commit, never ship
+config/local-overrides.json
+
+# editors
+.vscode/
+.idea/
